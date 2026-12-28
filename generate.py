@@ -8,8 +8,8 @@ LOGIN = os.environ.get("GITHUB_REPOSITORY_OWNER", "kikaaa151")
 SKIP = {LOGIN, "Siemens"}
 TITLE = "Hi, I'm Kristína"
 SUBTITLE = "I build web apps and small tools that solve problems I actually have."
-FEATURED = ("BudgetApp", "Tells you how much you can spend today. Budget math in integer cents, category classifier, offline PWA in three languages.", "React · TypeScript · IndexedDB · Vitest · Playwright")
-STACK = ["TypeScript", "JavaScript", "Python", "PowerShell", "React", "Next.js", "Node.js", "Tailwind", "PostgreSQL", "Supabase", "Redis", "Docker", "FFmpeg", "Vite", "Vitest"]
+FEATURED = ("BudgetApp", "Tells you how much you can spend today. Budget math in integer cents, category classifier, offline PWA in three languages.", "Angular · TypeScript · Supabase · IndexedDB · Vitest · Playwright")
+STACK = ["TypeScript", "JavaScript", "Python", "PowerShell", "Angular", "React", "Next.js", "Node.js", "Tailwind", "PostgreSQL", "Supabase", "Redis", "Docker", "FFmpeg", "Vite", "Vitest"]
 PROJECTS = [
     ("LoopSmith", "Turns a short prompt into a vertical video. Next.js, BullMQ and FFmpeg."),
     ("Usilovné labky", "Cat shelter website with filters and an adoption form. React."),
